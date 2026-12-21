@@ -260,7 +260,7 @@ final class Monitor: ObservableObject {
     func forceQuit(_ a: RunningApp) { a.app.forceTerminate() }
 
     // MARK: Advice
-    private func buildTips() -> [String] {
+    func buildTips() -> [String] {
         var t: [String] = []
         let topMem = apps.sorted { $0.memMB > $1.memMB }
         let topCPU = apps.sorted { $0.cpu > $1.cpu }

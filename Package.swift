@@ -5,6 +5,7 @@ let package = Package(
     name: "ResourceMonitor",
     platforms: [.macOS(.v14)],
     targets: [
-        .executableTarget(name: "ResourceMonitor", path: "Sources/ResourceMonitor")
+        .executableTarget(name: "ResourceMonitor", path: "Sources/ResourceMonitor"),
+        .testTarget(name: "ResourceMonitorTests", dependencies: ["ResourceMonitor"])
     ]
 )
